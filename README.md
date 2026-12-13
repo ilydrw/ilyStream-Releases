@@ -5,36 +5,40 @@ Official Windows installers and DeskThing companion bundles for
 
 [Download the latest release](https://github.com/ilydrw/ilyStream-Releases/releases/latest)
 
-## Version 0.2.3
+## Version 0.2.9
 
 | Download | Checksum |
 | --- | --- |
 | [Microsoft Store edition](https://apps.microsoft.com/detail/9MSMPP5FB6CT) | Microsoft-managed installation and updates |
-| [Windows installer (.exe)](https://github.com/ilydrw/ilyStream-Releases/releases/download/v0.2.3/ilyStream-Setup-0.2.3-windows-x64.exe) | [SHA-256](https://github.com/ilydrw/ilyStream-Releases/releases/download/v0.2.3/ilyStream-Setup-0.2.3-windows-x64.exe.sha256) |
-| [DeskThing companion ZIP](https://github.com/ilydrw/ilyStream-Releases/releases/download/v0.2.3/ilystream-deskthing-0.2.3.zip) | [SHA-256](https://github.com/ilydrw/ilyStream-Releases/releases/download/v0.2.3/ilystream-deskthing-0.2.3.zip.sha256) |
+| [Windows installer 0.2.9 (.exe)](https://github.com/ilydrw/ilyStream-Releases/releases/download/v0.2.9/ilyStream-Setup-0.2.9-windows-x64.exe) | [SHA-256](https://github.com/ilydrw/ilyStream-Releases/releases/download/v0.2.9/ilyStream-Setup-0.2.9-windows-x64.exe.sha256) |
+| [DeskThing companion 0.2.6 ZIP](https://github.com/ilydrw/ilyStream-Releases/releases/download/v0.2.6/ilystream-deskthing-0.2.6.zip) | [SHA-256](https://github.com/ilydrw/ilyStream-Releases/releases/download/v0.2.6/ilystream-deskthing-0.2.6.zip.sha256) |
+| [Optional Store virtual camera 0.2.6](https://github.com/ilydrw/ilyStream-Releases/releases/download/v0.2.6/ilyStream-Virtual-Camera-Setup-0.2.6-windows-x64.exe) | [SHA-256](https://github.com/ilydrw/ilyStream-Releases/releases/download/v0.2.6/ilyStream-Virtual-Camera-Setup-0.2.6-windows-x64.exe.sha256) |
 
 [Website downloads and setup](https://ilystream.app/download) ·
-[Version 0.2.3 release notes](https://github.com/ilydrw/ilyStream-Releases/releases/tag/v0.2.3)
+[Version 0.2.9 release notes](https://github.com/ilydrw/ilyStream-Releases/releases/tag/v0.2.9) ·
+[Version 0.2.8 release notes](https://github.com/ilydrw/ilyStream-Releases/releases/tag/v0.2.8)
 
-Windows installer: **140,560,067 bytes**. SHA-256:
+Windows installer: **176,196,055 bytes**. SHA-256:
 
 ```text
-4eff84680467e1a948b88fca6e3e0f156e506ac6853bc1aafd54604a71191b0d
+d4c8edf4a9ac8776f2e95976742c629b2e53aedcbb13d191b8a8a23991df4db6
 ```
 
-This Windows preview adds standalone Game Capture, expanded scene transitions,
-recording pause and layout choices, push-to-talk and push-to-mute, custom SRT
-output, stream delay and bitrate history. Install the matching DeskThing
-companion v0.2.3 for recording/replay, Preview/Program Take/Cut, mixer and source
-controls that follow confirmed desktop state.
+Version 0.2.9 fixes canvas selection in the StreamElements multistreaming dock:
+the menu stays open as the pointer moves to an option, and clicks reach the
+option under the pointer even when it overlaps another destination row.
 
-The Store update has been submitted and is in certification. Store customers
-remain on v0.2.2 until Microsoft finishes certification and publication.
+Version 0.2.8 improves StreamElements sign-in and first-time setup, including
+returning from onboarding to Destinations and recovering missing sign-in controls.
+Both versions retain their own release page, installer, checksum and signed update
+metadata. Older releases remain available in the
+[complete release history](https://github.com/ilydrw/ilyStream-Releases/releases).
 
-The Store edition uses Microsoft's update schedule and does not include virtual
-camera output. Choose the EXE installer for virtual camera output and ilyStream's
-authenticated in-app updater. The Store edition may have a different version
-while an update is being certified.
+Microsoft Store manages its edition's publication and updates independently.
+Store virtual camera output uses the separate optional add-on, versioned 0.2.6
+and compatible with Store app 0.2.5 or newer. The direct installer includes its
+own optional camera component and ilyStream's authenticated in-app updater.
+The DeskThing companion and camera add-on update independently from the desktop.
 
 ## Requirements
 
