@@ -5,32 +5,29 @@ Official Windows installers and DeskThing companion bundles for
 
 [Download the latest release](https://github.com/ilydrw/ilyStream-Releases/releases/latest)
 
-## Version 0.2.9
+## Version 0.3.0
 
 | Download | Checksum |
 | --- | --- |
 | [Microsoft Store edition](https://apps.microsoft.com/detail/9MSMPP5FB6CT) | Microsoft-managed installation and updates |
-| [Windows installer 0.2.9 (.exe)](https://github.com/ilydrw/ilyStream-Releases/releases/download/v0.2.9/ilyStream-Setup-0.2.9-windows-x64.exe) | [SHA-256](https://github.com/ilydrw/ilyStream-Releases/releases/download/v0.2.9/ilyStream-Setup-0.2.9-windows-x64.exe.sha256) |
+| [Windows installer 0.3.0 (.exe)](https://github.com/ilydrw/ilyStream-Releases/releases/download/v0.3.0/ilyStream-Setup-0.3.0-windows-x64.exe) | [SHA-256](https://github.com/ilydrw/ilyStream-Releases/releases/download/v0.3.0/ilyStream-Setup-0.3.0-windows-x64.exe.sha256) |
 | [DeskThing companion 0.2.6 ZIP](https://github.com/ilydrw/ilyStream-Releases/releases/download/v0.2.6/ilystream-deskthing-0.2.6.zip) | [SHA-256](https://github.com/ilydrw/ilyStream-Releases/releases/download/v0.2.6/ilystream-deskthing-0.2.6.zip.sha256) |
 | [Optional Store virtual camera 0.2.6](https://github.com/ilydrw/ilyStream-Releases/releases/download/v0.2.6/ilyStream-Virtual-Camera-Setup-0.2.6-windows-x64.exe) | [SHA-256](https://github.com/ilydrw/ilyStream-Releases/releases/download/v0.2.6/ilyStream-Virtual-Camera-Setup-0.2.6-windows-x64.exe.sha256) |
 
 [Website downloads and setup](https://ilystream.app/download) ·
-[Version 0.2.9 release notes](https://github.com/ilydrw/ilyStream-Releases/releases/tag/v0.2.9) ·
-[Version 0.2.8 release notes](https://github.com/ilydrw/ilyStream-Releases/releases/tag/v0.2.8)
+[Version 0.3.0 release notes](https://github.com/ilydrw/ilyStream-Releases/releases/tag/v0.3.0) ·
+[Version 0.2.9 release notes](https://github.com/ilydrw/ilyStream-Releases/releases/tag/v0.2.9)
 
-Windows installer: **176,196,055 bytes**. SHA-256:
+Windows installer: **177,628,671 bytes**. SHA-256:
 
 ```text
-d4c8edf4a9ac8776f2e95976742c629b2e53aedcbb13d191b8a8a23991df4db6
+c7847440e185ea444c91372cd028bfea96a78954e618aa6a4a05e7b4e9e3c1bf
 ```
 
-Version 0.2.9 fixes canvas selection in the StreamElements multistreaming dock:
-the menu stays open as the pointer moves to an option, and clicks reach the
-option under the pointer even when it overlaps another destination row.
+Version 0.3.0 adds a multitrack Video Editor, browser sign-in and go-live posts for
+social accounts, visual crop, scene collections and linked StreamElements canvases.
 
-Version 0.2.8 improves StreamElements sign-in and first-time setup, including
-returning from onboarding to Destinations and recovering missing sign-in controls.
-Both versions retain their own release page, installer, checksum and signed update
+Every version keeps its own release page, installer, checksum and signed update
 metadata. Older releases remain available in the
 [complete release history](https://github.com/ilydrw/ilyStream-Releases/releases).
 
