@@ -5,27 +5,27 @@ Official Windows installers and DeskThing companion bundles for
 
 [Download the latest release](https://github.com/ilydrw/ilyStream-Releases/releases/latest)
 
-## Version 0.3.0
+## Version 0.3.1
 
 | Download | Checksum |
 | --- | --- |
 | [Microsoft Store edition](https://apps.microsoft.com/detail/9MSMPP5FB6CT) | Microsoft-managed installation and updates |
-| [Windows installer 0.3.0 (.exe)](https://github.com/ilydrw/ilyStream-Releases/releases/download/v0.3.0/ilyStream-Setup-0.3.0-windows-x64.exe) | [SHA-256](https://github.com/ilydrw/ilyStream-Releases/releases/download/v0.3.0/ilyStream-Setup-0.3.0-windows-x64.exe.sha256) |
-| [DeskThing companion 0.2.6 ZIP](https://github.com/ilydrw/ilyStream-Releases/releases/download/v0.2.6/ilystream-deskthing-0.2.6.zip) | [SHA-256](https://github.com/ilydrw/ilyStream-Releases/releases/download/v0.2.6/ilystream-deskthing-0.2.6.zip.sha256) |
+| [Windows installer 0.3.1 (.exe)](https://github.com/ilydrw/ilyStream-Releases/releases/download/v0.3.1/ilyStream-Setup-0.3.1-windows-x64.exe) | [SHA-256](https://github.com/ilydrw/ilyStream-Releases/releases/download/v0.3.1/ilyStream-Setup-0.3.1-windows-x64.exe.sha256) |
+| [DeskThing companion 0.3.1 ZIP](https://github.com/ilydrw/ilyStream-Releases/releases/download/v0.3.1/ilystream-deskthing-0.3.1.zip) | [SHA-256](https://github.com/ilydrw/ilyStream-Releases/releases/download/v0.3.1/ilystream-deskthing-0.3.1.zip.sha256) |
 | [Optional Store virtual camera 0.2.6](https://github.com/ilydrw/ilyStream-Releases/releases/download/v0.2.6/ilyStream-Virtual-Camera-Setup-0.2.6-windows-x64.exe) | [SHA-256](https://github.com/ilydrw/ilyStream-Releases/releases/download/v0.2.6/ilyStream-Virtual-Camera-Setup-0.2.6-windows-x64.exe.sha256) |
 
 [Website downloads and setup](https://ilystream.app/download) ·
-[Version 0.3.0 release notes](https://github.com/ilydrw/ilyStream-Releases/releases/tag/v0.3.0) ·
-[Version 0.2.9 release notes](https://github.com/ilydrw/ilyStream-Releases/releases/tag/v0.2.9)
+[Version 0.3.1 release notes](https://github.com/ilydrw/ilyStream-Releases/releases/tag/v0.3.1) ·
+[Version 0.3.0 release notes](https://github.com/ilydrw/ilyStream-Releases/releases/tag/v0.3.0)
 
-Windows installer: **177,628,671 bytes**. SHA-256:
+Windows installer: **178,860,860 bytes**. SHA-256:
 
 ```text
-c7847440e185ea444c91372cd028bfea96a78954e618aa6a4a05e7b4e9e3c1bf
+70c4fb3a1931c58272d037ab1c9de179ac28f2c26a49877017d60506d15fd122
 ```
 
-Version 0.3.0 adds a multitrack Video Editor, browser sign-in and go-live posts for
-social accounts, visual crop, scene collections and linked StreamElements canvases.
+Version 0.3.1 introduces the optional [ilyStream Social](https://ilystream.app/feed) beta: profiles,
+desktop messages, co-streams with friends and go-live posts, plus separate source recording.
 
 Every version keeps its own release page, installer, checksum and signed update
 metadata. Older releases remain available in the
